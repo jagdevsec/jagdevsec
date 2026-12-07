@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hola, soy Javier 👋
 
-<!--
-**jagdevsec/jagdevsec** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desarrollador fullstack con JavaScript, en Colombia. Completé el programa [Desarrollo Fullstack con JavaScript](https://app.codica.la/programs/fullstack-javascript) de Códica: seis proyectos revisados por mentores, desde utilidades de línea de comandos hasta aplicaciones web desplegadas con base de datos.
 
-Here are some ideas to get you started:
+Me gusta el código que se puede leer, las pruebas que corren en cada commit y entender por qué funciona algo antes de darlo por terminado.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Proyectos
+
+| | |
+| --- | --- |
+| [![Gestor de tareas](https://raw.githubusercontent.com/jagdevsec/fullstack-javascript-project-141/main/docs/screenshots/tasks.png)](https://github.com/jagdevsec/fullstack-javascript-project-141) | [![Chat en tiempo real](https://raw.githubusercontent.com/jagdevsec/fullstack-javascript-project-139/main/docs/screenshots/chat.png)](https://github.com/jagdevsec/fullstack-javascript-project-139) |
+| **[Gestor de tareas](https://github.com/jagdevsec/fullstack-javascript-project-141)** · [demo](https://fullstack-javascript-project-141-saxq.onrender.com/)<br>Tareas con estados, etiquetas, ejecutores y filtros. Fastify, PostgreSQL, Drizzle ORM, Tailwind CSS, Docker. | **[Chat en tiempo real](https://github.com/jagdevsec/fullstack-javascript-project-139)** · [demo](https://fullstack-javascript-project-139-l261.onrender.com)<br>Chat por canales con WebSocket. React, TanStack Query, Zustand, Socket.IO, Mantine. |
+
+| Proyecto | Qué es | Tecnologías |
+| --- | --- | --- |
+| [Agregador de RSS](https://github.com/jagdevsec/fullstack-javascript-project-137) · [demo](https://fullstack-javascript-project-137-tan.vercel.app) | Lector de feeds en el navegador, con actualización automática. | JavaScript sin framework, Valtio, yup, Vite, Tailwind CSS |
+| [Cargador de páginas](https://github.com/jagdevsec/fullstack-javascript-project-138) | CLI que descarga una página web con sus recursos para verla sin conexión. | Node.js, axios, cheerio, Vitest, nock |
+| [Calculadora de diferencias](https://github.com/jagdevsec/fullstack-javascript-project-103) | CLI que compara archivos JSON y YAML y muestra qué cambió. | Node.js, commander, Vitest |
+| [Juegos mentales](https://github.com/jagdevsec/fullstack-javascript-project-98) | Cinco juegos de cálculo mental para la terminal. | Node.js, ESLint |
+
+Las demos de Render usan el plan gratuito: la primera carga puede tardar hasta un minuto.
+
+## Con qué trabajo
+
+- **Lenguajes:** JavaScript, TypeScript, HTML, CSS
+- **Frontend:** React, Vite, Tailwind CSS, Mantine, TanStack Query, Zustand
+- **Backend:** Node.js, Fastify, PostgreSQL, Drizzle ORM, Socket.IO
+- **Pruebas y calidad:** Vitest, Jest, ESLint, oxlint, GitHub Actions
+- **Despliegue y operación:** Docker, Render, Vercel, Sentry
