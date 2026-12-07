@@ -1,8 +1,8 @@
 # Hola, soy Javier 👋
 
-Desarrollador fullstack con JavaScript, en Colombia. Completé el programa [Desarrollo Fullstack con JavaScript](https://app.codica.la/programs/fullstack-javascript) de Códica: seis proyectos revisados por mentores, desde utilidades de línea de comandos hasta aplicaciones web desplegadas con base de datos.
+Ingeniero de Sistemas en Barranquilla, Colombia. Trabajo entre dos áreas: el análisis de datos y la automatización de procesos (Python, SQL, Power BI), donde llevo más de seis años, y el desarrollo web fullstack con JavaScript y TypeScript, que ejerzo como freelance.
 
-Me gusta el código que se puede leer, las pruebas que corren en cada commit y entender por qué funciona algo antes de darlo por terminado.
+Completé el programa [Desarrollo Fullstack con JavaScript](https://app.codica.la/programs/fullstack-javascript) de Códica: seis proyectos revisados por mentores, desde utilidades de línea de comandos hasta aplicaciones web desplegadas con base de datos. Son los que aparecen aquí.
 
 ## Proyectos
 
@@ -22,8 +22,9 @@ Las demos de Render usan el plan gratuito: la primera carga puede tardar hasta u
 
 ## Con qué trabajo
 
-- **Lenguajes:** JavaScript, TypeScript, HTML, CSS
+- **Lenguajes:** JavaScript, TypeScript, Python, SQL, HTML, CSS
 - **Frontend:** React, Vite, Tailwind CSS, Mantine, TanStack Query, Zustand
 - **Backend:** Node.js, Fastify, PostgreSQL, Drizzle ORM, Socket.IO
 - **Pruebas y calidad:** Vitest, Jest, ESLint, oxlint, GitHub Actions
+- **Datos y automatización:** Power BI (DAX, Power Query), Power Automate, Excel avanzado (VBA)
 - **Despliegue y operación:** Docker, Render, Vercel, Sentry
